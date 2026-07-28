@@ -1,12 +1,12 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # GREEN TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Galway Girl
@@ -32,7 +32,7 @@
 - Do not shake.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Gin Paul Jones
@@ -61,8 +61,8 @@
 - Leave room for carbonation.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Harder They Rum
@@ -91,7 +91,7 @@
 - Use fresh serving ice.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## My Paloma
@@ -122,5 +122,5 @@
 - Stir gently if needed.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```

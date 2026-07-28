@@ -1,5 +1,5 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{11.75pt}
 \setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
@@ -7,7 +7,7 @@
 # RED TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Martini
@@ -38,7 +38,7 @@ Dirty Martini
 - Follow the house recipe unless the guest requests otherwise.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Manhattan
@@ -67,8 +67,8 @@ Dirty Martini
 - Measure the vermouth carefully.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Whiskey Sour
@@ -100,7 +100,7 @@ Dirty Martini
 - Dry shake before adding ice.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Lemon Drop
@@ -127,5 +127,5 @@ Dirty Martini
 - Shake until well chilled.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```

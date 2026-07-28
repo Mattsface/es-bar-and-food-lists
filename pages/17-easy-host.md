@@ -1,6 +1,6 @@
 # EASY HOST
 
-As our host, you are the first person from Easy Street that the public will be in contact with.
+As our host, you are the first person that the public will be in contact with.
 
 Be sure to make everyone feel welcome when they arrive and thank them warmly when they depart.
 

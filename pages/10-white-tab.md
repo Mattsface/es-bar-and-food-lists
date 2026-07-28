@@ -1,12 +1,12 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # WHITE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Americano Spritz
@@ -34,7 +34,7 @@
 - Add tonic last.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Non-Alcoholic Manhattan
@@ -56,8 +56,8 @@
 3. Stir.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Non-Alcoholic Boulevardier
@@ -79,7 +79,7 @@
 3. Stir.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Non-Alcoholic Old Fashioned
@@ -108,5 +108,5 @@
 - Built exactly like the house Old Fashioned using Lyre's American Malt.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```

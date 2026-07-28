@@ -1,12 +1,12 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # YELLOW TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Daiquiri
@@ -32,7 +32,7 @@
 - No soda.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Gimlet
@@ -58,8 +58,8 @@
 - Shake thoroughly.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Margarita
@@ -86,7 +86,7 @@
 - Confirm salted or Tajin rim if requested.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## High Voltage *(Inactive)*
@@ -110,5 +110,5 @@ Crossed out on the original training sheet.
 Confirm availability before serving.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```

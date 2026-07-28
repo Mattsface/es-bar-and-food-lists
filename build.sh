@@ -5,7 +5,7 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$ROOT"
 
 PAGES_DIR="pages"
-OUT_PDF="West-5-Field-Manual.pdf"
+OUT_PDF="Field-Manual.pdf"
 ASSEMBLED="_assembled.md"
 LOG="build.log"
 

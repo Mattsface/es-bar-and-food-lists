@@ -1,6 +1,6 @@
 # AGENTS.md
 
-You are maintaining the West 5 Field Manual.
+You are maintaining the Field Manual.
 
 Rules:
 

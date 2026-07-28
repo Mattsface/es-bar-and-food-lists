@@ -1,10 +1,8 @@
 ---
-title: "West 5 Field Manual"
+title: "Field Manual"
 author: "Matthew Spah"
 date: "Revision 1.0"
 ---
-
-# WEST 5
 
 # FIELD MANUAL
 
@@ -88,7 +86,7 @@ Record every recipe or procedure change in this section.
 - Ol' Dirty Fashioned
 - Proud Mary
 - Shirley Temple of the Dog
-- West 5 Mai Tai
+- Mai Tai
 
 ## ORANGE TAB
 
@@ -245,14 +243,14 @@ Always discard the shaker ice and strain onto new serving ice.
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # GREEN TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Galway Girl
@@ -278,7 +276,7 @@ Always discard the shaker ice and strain onto new serving ice.
 - Do not shake.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Gin Paul Jones
@@ -307,8 +305,8 @@ Always discard the shaker ice and strain onto new serving ice.
 - Leave room for carbonation.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Harder They Rum
@@ -337,7 +335,7 @@ Always discard the shaker ice and strain onto new serving ice.
 - Use fresh serving ice.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## My Paloma
@@ -368,13 +366,13 @@ Always discard the shaker ice and strain onto new serving ice.
 - Stir gently if needed.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{11.75pt}
 \setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
@@ -382,7 +380,7 @@ Always discard the shaker ice and strain onto new serving ice.
 # BLUE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Ol' Dirty Fashioned
@@ -416,7 +414,7 @@ Always discard the shaker ice and strain onto new serving ice.
 - The second stir chills and slightly dilutes the cocktail.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Proud Mary
@@ -453,8 +451,8 @@ Always discard the shaker ice and strain onto new serving ice.
 - Make sure garnishes are secure.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Shirley Temple of the Dog
@@ -482,10 +480,10 @@ Always discard the shaker ice and strain onto new serving ice.
 - Add Sprite last to preserve carbonation.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
-## West 5 Mai Tai
+## Mai Tai
 
 **Glass:** Mai Tai Glass
 
@@ -513,20 +511,20 @@ Always discard the shaker ice and strain onto new serving ice.
 - Pour Myer's slowly for a clean layer.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # ORANGE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Espresso Martini
@@ -554,7 +552,7 @@ Always discard the shaker ice and strain onto new serving ice.
 - Serve immediately after straining.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Hot Toddy
@@ -588,8 +586,8 @@ Always discard the shaker ice and strain onto new serving ice.
 - Handle hot mugs carefully.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Aperol Spritz
@@ -617,7 +615,7 @@ Always discard the shaker ice and strain onto new serving ice.
 - Add soda gently.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Boulevardier
@@ -644,13 +642,13 @@ Always discard the shaker ice and strain onto new serving ice.
 - Stir, don't shake.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{11.75pt}
 \setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
@@ -658,7 +656,7 @@ Always discard the shaker ice and strain onto new serving ice.
 # RED TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Martini
@@ -689,7 +687,7 @@ Dirty Martini
 - Follow the house recipe unless the guest requests otherwise.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Manhattan
@@ -718,8 +716,8 @@ Dirty Martini
 - Measure the vermouth carefully.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Whiskey Sour
@@ -751,7 +749,7 @@ Dirty Martini
 - Dry shake before adding ice.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Lemon Drop
@@ -778,20 +776,20 @@ Dirty Martini
 - Shake until well chilled.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # YELLOW TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Daiquiri
@@ -817,7 +815,7 @@ Dirty Martini
 - No soda.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Gimlet
@@ -843,8 +841,8 @@ Dirty Martini
 - Shake thoroughly.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Margarita
@@ -871,7 +869,7 @@ Dirty Martini
 - Confirm salted or Tajin rim if requested.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## High Voltage *(Inactive)*
@@ -895,20 +893,20 @@ Crossed out on the original training sheet.
 Confirm availability before serving.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # WHITE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Americano Spritz
@@ -936,7 +934,7 @@ Confirm availability before serving.
 - Add tonic last.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Non-Alcoholic Manhattan
@@ -958,8 +956,8 @@ Confirm availability before serving.
 3. Stir.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Non-Alcoholic Boulevardier
@@ -981,7 +979,7 @@ Confirm availability before serving.
 3. Stir.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Non-Alcoholic Old Fashioned
@@ -1010,20 +1008,20 @@ Confirm availability before serving.
 - Built exactly like the house Old Fashioned using Lyre's American Malt.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
 
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # PURPLE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Large Marge Margarita
@@ -1056,7 +1054,7 @@ Confirm availability before serving.
 - Pour Grand Marnier slowly over a bar spoon.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Mimosa
@@ -1081,8 +1079,8 @@ Confirm availability before serving.
 - Pour slowly to control foaming.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Negroni
@@ -1109,7 +1107,7 @@ Confirm availability before serving.
 - Stir to preserve clarity.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Cosmopolitan
@@ -1136,7 +1134,7 @@ Confirm availability before serving.
 - Strain cleanly.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
 
 \newpage
@@ -1432,7 +1430,7 @@ Never reuse the shaker ice.
 
 # EASY HOST
 
-As our host, you are the first person from Easy Street that the public will be in contact with.
+As our host, you are the first person that the public will be in contact with.
 
 Be sure to make everyone feel welcome when they arrive and thank them warmly when they depart.
 
@@ -1717,7 +1715,7 @@ Record all recipe changes, procedure updates, and additions to this manual.
 
 | Version | Date | Section | Description |
 |----------|------|---------|-------------|
-| 1.0 | __________ | Initial Release | West 5 Field Manual Created |
+| 1.0 | __________ | Initial Release | Field Manual Created |
 | | | | |
 | | | | |
 | | | | |

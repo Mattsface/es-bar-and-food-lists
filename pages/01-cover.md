@@ -1,10 +1,8 @@
 ---
-title: "West 5 Field Manual"
+title: "Field Manual"
 author: "Matthew Spah"
 date: "Revision 1.0"
 ---
-
-# WEST 5
 
 # FIELD MANUAL
 

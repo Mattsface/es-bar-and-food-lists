@@ -19,7 +19,7 @@
 - Ol' Dirty Fashioned
 - Proud Mary
 - Shirley Temple of the Dog
-- West 5 Mai Tai
+- Mai Tai
 
 ## ORANGE TAB
 

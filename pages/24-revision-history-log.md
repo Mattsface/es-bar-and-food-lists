@@ -9,7 +9,7 @@ Record all recipe changes, procedure updates, and additions to this manual.
 
 | Version | Date | Section | Description |
 |----------|------|---------|-------------|
-| 1.0 | __________ | Initial Release | West 5 Field Manual Created |
+| 1.0 | __________ | Initial Release | Field Manual Created |
 | | | | |
 | | | | |
 | | | | |

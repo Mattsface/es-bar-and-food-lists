@@ -1,5 +1,5 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{11.75pt}
 \setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
@@ -7,7 +7,7 @@
 # BLUE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Ol' Dirty Fashioned
@@ -41,7 +41,7 @@
 - The second stir chills and slightly dilutes the cocktail.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Proud Mary
@@ -78,8 +78,8 @@
 - Make sure garnishes are secure.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Shirley Temple of the Dog
@@ -107,10 +107,10 @@
 - Add Sprite last to preserve carbonation.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
-## West 5 Mai Tai
+## Mai Tai
 
 **Glass:** Mai Tai Glass
 
@@ -138,5 +138,5 @@
 - Pour Myer's slowly for a clean layer.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```

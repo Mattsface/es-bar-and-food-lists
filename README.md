@@ -1,4 +1,4 @@
-# West 5 Field Manual
+# Field Manual
 
 Source content lives in `pages/` — one Markdown file per printed page.
 
@@ -12,4 +12,4 @@ python3 scripts/render_cocktail_tabs.py
 ./build.sh
 ```
 
-Produces `West-5-Field-Manual.pdf` and refreshes `combined.md` from the page files.
+Produces `Field-Manual.pdf` and refreshes `combined.md` from the page files.

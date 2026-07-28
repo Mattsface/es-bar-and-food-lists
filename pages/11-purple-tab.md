@@ -1,12 +1,12 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # PURPLE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Large Marge Margarita
@@ -39,7 +39,7 @@
 - Pour Grand Marnier slowly over a bar spoon.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Mimosa
@@ -64,8 +64,8 @@
 - Pour slowly to control foaming.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Negroni
@@ -92,7 +92,7 @@
 - Stir to preserve clarity.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Cosmopolitan
@@ -119,5 +119,5 @@
 - Strain cleanly.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```

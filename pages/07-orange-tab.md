@@ -1,12 +1,12 @@
 ```{=latex}
-\westfivetabprep
+\recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
 ```
 
 # ORANGE TAB
 
 ```{=latex}
-\noindent\westfivecardbegin
+\noindent\recipecardbegin
 ```
 
 ## Espresso Martini
@@ -34,7 +34,7 @@
 - Serve immediately after straining.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Hot Toddy
@@ -68,8 +68,8 @@
 - Handle hot mugs carefully.
 
 ```{=latex}
-\westfivecardend
-\westfivecardrowsep\westfivecardbegin
+\recipecardend
+\recipecardrowsep\recipecardbegin
 ```
 
 ## Aperol Spritz
@@ -97,7 +97,7 @@
 - Add soda gently.
 
 ```{=latex}
-\westfivecardend\westfivecardgap\westfivecardbegin
+\recipecardend\recipecardgap\recipecardbegin
 ```
 
 ## Boulevardier
@@ -124,5 +124,5 @@
 - Stir, don't shake.
 
 ```{=latex}
-\westfivecardend
+\recipecardend
 ```
