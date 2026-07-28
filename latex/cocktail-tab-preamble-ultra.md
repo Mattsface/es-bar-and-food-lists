@@ -1,0 +1,9 @@
+```{=latex}
+\titlespacing*{\section}{0pt}{3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{12.25pt}
+\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```

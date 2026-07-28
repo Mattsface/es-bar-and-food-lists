@@ -66,6 +66,11 @@ Record every recipe or procedure change in this section.
 
 \newpage
 
+```{=latex}
+\begin{multicols}{2}
+\setlength{\parskip}{0pt}
+```
+
 # Table of Contents
 
 # Cocktail Recipes
@@ -76,9 +81,6 @@ Record every recipe or procedure change in this section.
 - Gin Paul Jones
 - Harder They Rum
 - My Paloma
-- Large Marge Margarita
-
----
 
 ## BLUE TAB
 
@@ -86,9 +88,6 @@ Record every recipe or procedure change in this section.
 - Proud Mary
 - Shirley Temple of the Dog
 - West 5 Mai Tai
-- Mimosa
-
----
 
 ## ORANGE TAB
 
@@ -96,9 +95,6 @@ Record every recipe or procedure change in this section.
 - Hot Toddy
 - Aperol Spritz
 - Boulevardier
-- Negroni
-
----
 
 ## RED TAB
 
@@ -106,9 +102,6 @@ Record every recipe or procedure change in this section.
 - Manhattan
 - Whiskey Sour
 - Lemon Drop
-- Cosmopolitan
-
----
 
 ## YELLOW TAB
 
@@ -117,8 +110,6 @@ Record every recipe or procedure change in this section.
 - Margarita
 - High Voltage *(Inactive)*
 
----
-
 ## WHITE TAB
 
 - Americano Spritz
@@ -126,15 +117,18 @@ Record every recipe or procedure change in this section.
 - Non-Alcoholic Boulevardier
 - Non-Alcoholic Old Fashioned
 
----
+## PURPLE TAB
+
+- Large Marge Margarita
+- Mimosa
+- Negroni
+- Cosmopolitan
 
 # Reference
 
 - Quick Start
 - Bartending Techniques
 - Quick Reference
-
----
 
 # Operations
 
@@ -145,13 +139,15 @@ Record every recipe or procedure change in this section.
 - Bar Opening
 - Bar Closing
 
----
-
 # Notes
 
 - Personal Notes
 - Recipe Changes
 - Seasonal Cocktails
+
+```{=latex}
+\end{multicols}
+```
 
 \newpage
 
@@ -166,7 +162,10 @@ Record every recipe or procedure change in this section.
 | 1.5 oz | 3 |
 | 2 oz | 4 |
 
----
+```{=latex}
+\begin{multicols}{2}
+\setlength{\parskip}{0pt}
+```
 
 ## Shake
 
@@ -177,8 +176,6 @@ Shake cocktails containing:
 - Dairy
 - Egg White
 - Espresso
-
----
 
 ## Stir
 
@@ -191,8 +188,6 @@ Examples:
 - Boulevardier
 - Old Fashioned
 
----
-
 ## Build
 
 Pour ingredients directly into the serving glass.
@@ -204,8 +199,6 @@ Examples:
 - Shirley Temple of the Dog
 - Galway Girl
 
----
-
 ## Float
 
 Pour gently over the back of a bar spoon.
@@ -215,8 +208,6 @@ Examples:
 - Grand Marnier
 - Myer's Dark Rum
 
----
-
 ## Fresh Ice
 
 Whenever a recipe says:
@@ -224,8 +215,6 @@ Whenever a recipe says:
 > Strain over fresh ice
 
 Always discard the shaker ice and strain onto new serving ice.
-
----
 
 ## Common Garnishes
 
@@ -238,8 +227,6 @@ Always discard the shaker ice and strain onto new serving ice.
 - Cinnamon Bear
 - Tajin Rim
 
----
-
 ## Common Glassware
 
 - Coffee Mug
@@ -248,18 +235,20 @@ Always discard the shaker ice and strain onto new serving ice.
 - Pint Glass
 - Mai Tai Glass
 
+```{=latex}
+\end{multicols}
+```
+
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{2pt}{1pt}
-\titlespacing*{\subsection}{0pt}{1pt}{0pt}
+\titlespacing*{\section}{0pt}{6pt}{10pt}
+\titlespacing*{\subsection}{0pt}{13pt}{6pt}
 \setlength{\parskip}{0pt}
-\setlist[itemize}{nosep}
-\setlist[enumerate]{nosep}
-```
-
-```{=latex}
+\setlength{\baselineskip}{14pt}
+\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
 \begin{multicols}{2}
+\raggedcolumns
 ```
 
 # GREEN TAB
@@ -285,9 +274,7 @@ Always discard the shaker ice and strain onto new serving ice.
 - Hot coffee is added last.
 - Build directly in the serving mug.
 - Do not shake.
-
----
-
+  
 ## Gin Paul Jones
 
 **Glass:** Pint Glass
@@ -313,8 +300,6 @@ Always discard the shaker ice and strain onto new serving ice.
 - Add soda after straining.
 - Leave room for carbonation.
 
----
-
 ## Harder They Rum
 
 **Glass:** Pint Glass
@@ -339,8 +324,6 @@ Always discard the shaker ice and strain onto new serving ice.
 
 - Citrus cocktails are always shaken.
 - Use fresh serving ice.
-
----
 
 ## My Paloma
 
@@ -369,7 +352,602 @@ Always discard the shaker ice and strain onto new serving ice.
 - Add Squirt last.
 - Stir gently if needed.
 
----
+```{=latex}
+\end{multicols}
+```
+
+\newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{12.25pt}
+\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```
+
+# BLUE TAB
+
+## Ol' Dirty Fashioned
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Whiskey (Guest's choice of Rye or Bourbon)
+- 1 Sugar Cube
+- Splash of Water
+- 4 dashes Angostura Bitters
+- 3 dashes Orange Bitters
+- 1/4 Bar Spoon Luxardo Cherry Juice
+
+**Build**
+
+1. Muddle the sugar cube with water and both bitters.
+2. Add whiskey.
+3. Add Luxardo cherry juice.
+4. Stir.
+5. Add ice.
+6. Stir again for 5–10 turns to dilute.
+
+**Garnish:** Cherry on a cocktail pick
+
+**Bartender Notes**
+
+- Muddle only until the sugar dissolves.
+- Never shake an Old Fashioned.
+- The second stir chills and slightly dilutes the cocktail.
+
+## Proud Mary
+
+**Glass:** Pint Glass
+
+**Rim:** Tajin
+
+**Ingredients**
+
+- 1.5 oz Olympia Vodka
+- 0.5 oz Lemon Juice
+- 4 dashes Tabasco
+- Bloody Mary Mix
+
+**Build**
+
+1. Rim glass with Tajin.
+2. Fill with ice.
+3. Add vodka.
+4. Add lemon juice.
+5. Add Tabasco.
+6. Fill with Bloody Mary Mix.
+
+**Garnish**
+
+- Lemon
+- Olive
+- Pickle
+
+**Bartender Notes**
+
+- Add additional Tabasco upon request.
+- Make sure garnishes are secure.
+
+## Shirley Temple of the Dog
+
+**Glass:** 12 oz Glass
+
+**Ingredients**
+
+- 1.5 oz Olympia Vodka
+- 0.75 oz Grenadine
+- Sprite
+
+**Build**
+
+1. Fill glass with ice.
+2. Add vodka.
+3. Add Grenadine.
+4. Stir.
+5. Top with Sprite.
+
+**Garnish:** Cherry on a cocktail pick
+
+**Bartender Notes**
+
+- Add Sprite last to preserve carbonation.
+
+## West 5 Mai Tai
+
+**Glass:** Mai Tai Glass
+
+**Ingredients**
+
+- 2 oz Bacardi Gold
+- Mai Tai Mix
+- 1 oz Myer's Dark Rum (Float)
+
+**Build**
+
+1. Fill glass with ice.
+2. Add Bacardi Gold.
+3. Fill with Mai Tai Mix.
+4. Float Myer's Dark Rum.
+
+**Garnish**
+
+- Lime
+- Cherry on umbrella pick
+
+**Bartender Notes**
+
+- Leave room for the float.
+- Pour Myer's slowly for a clean layer.
+
+```{=latex}
+\end{multicols}
+```
+
+\newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{6pt}{10pt}
+\titlespacing*{\subsection}{0pt}{13pt}{6pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{14pt}
+\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```
+
+# ORANGE TAB
+
+## Espresso Martini
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Vodka
+- 1 oz Espresso
+- 0.5 oz Kahlua
+- 0.25 oz Simple Syrup
+
+**Build**
+
+1. Add all ingredients to shaker with ice.
+2. Shake aggressively.
+3. Strain into glass.
+
+**Garnish:** None
+
+**Bartender Notes**
+
+- A hard shake creates the crema.
+- Serve immediately after straining.
+
+## Hot Toddy
+
+**Glass:** Coffee Mug
+
+**Ingredients**
+
+- 2 oz Whiskey
+- 0.5 oz Fireball
+- 1 Tbsp Honey
+- Hot Water
+
+**Build**
+
+1. Add honey.
+2. Fill mug one-third full with hot water.
+3. Stir until honey dissolves.
+4. Add whiskey.
+5. Add Fireball.
+6. Stir again.
+
+**Garnish**
+
+- Lemon Wedge
+- Cinnamon Bear on cocktail pick
+
+**Bartender Notes**
+
+- Dissolve the honey before adding spirits.
+- Handle hot mugs carefully.
+
+## Aperol Spritz
+
+**Glass:** 12 oz Glass
+
+**Ingredients**
+
+- 1.5 oz Aperol
+- 3 oz Champagne
+- Soda Water
+
+**Build**
+
+1. Fill glass with ice.
+2. Add Champagne.
+3. Add Aperol.
+4. Top with soda water.
+
+**Garnish:** None
+
+**Bartender Notes**
+
+- Never shake.
+- Add soda gently.
+
+
+## Boulevardier
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 1.5 oz Bourbon
+- 0.75 oz Sweet Vermouth
+- 0.75 oz Campari
+
+**Build**
+
+1. Add ingredients.
+2. Fill with ice.
+3. Stir until chilled.
+
+**Garnish:** None
+
+**Bartender Notes**
+
+- Spirit-forward cocktail.
+- Stir, don't shake.
+
+```{=latex}
+\end{multicols}
+```
+
+\newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{12.25pt}
+\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```
+
+# RED TAB
+
+## Martini
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2.5 oz Vodka or Gin
+- 0.5 oz Dolin Dry Vermouth
+
+**Build**
+
+1. Shake with ice.
+2. Strain into an 8 oz glass.
+
+**Garnish:** Olives on a cocktail pick
+
+**House Variation:** Dirty Martini
+
+- Add 0.5 oz Olive Brine
+
+**Bartender Notes**
+
+- Confirm vodka or gin.
+- Ask if the guest wants it dirty.
+- Follow the house recipe unless the guest requests otherwise.
+
+## Manhattan
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Rye
+- 1 oz Sweet Vermouth
+- 2 dashes Orange Bitters
+- 2 dashes Angostura Bitters
+
+**Build**
+
+1. Add ingredients.
+2. Fill with ice.
+3. Stir until chilled.
+4. Strain into glass.
+
+**Garnish:** Cherry on cocktail pick
+
+**Bartender Notes**
+
+- Stir only.
+- Measure the vermouth carefully.
+
+## Whiskey Sour
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Rye
+- 0.5 oz Lemon Juice
+- 0.5 oz Lime Juice
+- 0.5 oz Simple Syrup
+- 1 oz Egg White
+
+**Build**
+
+1. Add ingredients.
+2. Dry shake.
+3. Add ice.
+4. Shake again.
+5. Strain over fresh ice.
+
+**Garnish:** Lemon Wedge
+
+**Bartender Notes**
+
+- Egg white available from kitchen.
+- Omit if unavailable.
+- Dry shake before adding ice.
+
+## Lemon Drop
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Vodka
+- 0.75 oz Lemon Juice
+- 0.5 oz Simple Syrup
+- 0.25 oz Orange Curaçao or Triple Sec
+
+**Build**
+
+1. Shake with ice.
+2. Strain into glass.
+
+**Garnish:** Lemon Wedge
+
+**Bartender Notes**
+
+- Balance lemon and syrup carefully.
+- Shake until well chilled.
+
+```{=latex}
+\end{multicols}
+```
+
+\newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{6pt}{10pt}
+\titlespacing*{\subsection}{0pt}{13pt}{6pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{14pt}
+\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```
+
+# YELLOW TAB
+
+## Daiquiri
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Rum
+- 1 oz Lime Juice
+- 0.75 oz Simple Syrup
+
+**Build**
+
+1. Shake with ice.
+2. Strain into glass.
+
+**Garnish:** Lime Wedge
+
+**Bartender Notes**
+
+- Classic daiquiris are not frozen.
+- No soda.
+
+## Gimlet
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2.5 oz Gin
+- 0.5 oz Lime Juice
+- 0.25 oz Simple Syrup
+
+**Build**
+
+1. Shake with ice.
+2. Strain into glass.
+
+**Garnish:** Lime Wedge
+
+**Bartender Notes**
+
+- Gin-forward cocktail.
+- Shake thoroughly.
+
+## Margarita
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Tequila
+- 1 oz Lime Juice
+- 0.75 oz Orange Curaçao or Triple Sec
+- 0.5 oz Simple Syrup
+
+**Build**
+
+1. Shake with ice.
+2. Dump into serving glass.
+
+**Garnish:** Lime Wedge
+
+**Bartender Notes**
+
+- Dump means pour the entire shaker contents into the serving glass.
+- Confirm salted or Tajin rim if requested.
+
+## High Voltage *(Inactive)*
+
+**Glass:** Pint Glass
+
+**Ingredients**
+
+- 2 oz Olympia Vodka
+- All-In Energy Drink (Any Flavor)
+
+**Build**
+
+1. Fill pint glass with ice.
+2. Add vodka.
+3. Top with All-In Energy Drink.
+
+**Status:** Crossed out on the original training sheet.
+
+Confirm availability before serving.
+
+```{=latex}
+\end{multicols}
+```
+
+\newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{6pt}{10pt}
+\titlespacing*{\subsection}{0pt}{13pt}{6pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{14pt}
+\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```
+
+# WHITE TAB
+
+## Americano Spritz
+
+**Glass:** 12 oz Glass
+
+**Ingredients**
+
+- 1 oz Lyre's Italian Orange or Giffard Aperitif
+- 1 oz Lyre's Aperitif Rosso
+- Tonic
+
+**Build**
+
+1. Fill with ice.
+2. Add Italian Orange.
+3. Add Aperitif Rosso.
+4. Top with tonic.
+5. Stir gently.
+
+**Garnish:** None
+
+**Bartender Notes**
+
+- Add tonic last.
+
+## Non-Alcoholic Manhattan
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Lyre's American Malt
+- 1 oz Lyre's Aperitif Rosso
+- 4 dashes Angostura Bitters
+
+**Build**
+
+1. Add ingredients.
+2. Fill with ice.
+3. Stir.
+
+**Garnish:** Cherry on cocktail pick
+
+## Non-Alcoholic Boulevardier
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 1 oz Lyre's American Malt
+- 1 oz Italian Orange or Giffard Aperitif
+- 1 oz Lyre's Aperitif Rosso
+
+**Build**
+
+1. Add ingredients.
+2. Fill with ice.
+3. Stir.
+
+**Garnish:** Cherry on cocktail pick
+
+## Non-Alcoholic Old Fashioned
+
+**Glass:** 8 oz Glass
+
+**Ingredients**
+
+- 2 oz Lyre's American Malt
+- 0.5 oz Simple Syrup
+  - OR
+- 1 Sugar Cube muddled with water
+- 4 dashes Angostura Bitters
+- 4 dashes Orange Bitters
+
+**Build**
+
+1. Add ingredients.
+2. Fill with ice.
+3. Stir.
+
+**Garnish:** Cherry on cocktail pick
+
+**Bartender Notes**
+
+- Built exactly like the house Old Fashioned using Lyre's American Malt.
+
+```{=latex}
+\end{multicols}
+```
+
+\newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{6pt}{10pt}
+\titlespacing*{\subsection}{0pt}{13pt}{6pt}
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{14pt}
+\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
+\begin{multicols}{2}
+\raggedcolumns
+```
+
+# PURPLE TAB
 
 ## Large Marge Margarita
 
@@ -402,718 +980,82 @@ Tajin
 - Leave room for the float.
 - Pour Grand Marnier slowly over a bar spoon.
 
-```{=latex}
-\end{multicols}
-```
-
-\newpage
-
-# BLUE TAB
-
-## Ol' Dirty Fashioned
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Whiskey (Guest's choice of Rye or Bourbon)
-- 1 Sugar Cube
-- Splash of Water
-- 4 dashes Angostura Bitters
-- 3 dashes Orange Bitters
-- 1/4 Bar Spoon Luxardo Cherry Juice
-
-### Build
-
-1. Muddle the sugar cube with water and both bitters.
-2. Add whiskey.
-3. Add Luxardo cherry juice.
-4. Stir.
-5. Add ice.
-6. Stir again for 5–10 turns to dilute.
-
-### Garnish
-
-Cherry on a cocktail pick
-
-### Bartender Notes
-
-- Muddle only until the sugar dissolves.
-- Never shake an Old Fashioned.
-- The second stir chills and slightly dilutes the cocktail.
-
----
-
-## Proud Mary
-
-### Glass
-
-Pint Glass
-
-### Rim
-
-Tajin
-
-### Ingredients
-
-- 1.5 oz Olympia Vodka
-- 0.5 oz Lemon Juice
-- 4 dashes Tabasco
-- Bloody Mary Mix
-
-### Build
-
-1. Rim glass with Tajin.
-2. Fill with ice.
-3. Add vodka.
-4. Add lemon juice.
-5. Add Tabasco.
-6. Fill with Bloody Mary Mix.
-
-### Garnish
-
-- Lemon
-- Olive
-- Pickle
-
-### Bartender Notes
-
-- Add additional Tabasco upon request.
-- Make sure garnishes are secure.
-
----
-
-## Shirley Temple of the Dog
-
-### Glass
-
-12 oz Glass
-
-### Ingredients
-
-- 1.5 oz Olympia Vodka
-- 0.75 oz Grenadine
-- Sprite
-
-### Build
-
-1. Fill glass with ice.
-2. Add vodka.
-3. Add Grenadine.
-4. Stir.
-5. Top with Sprite.
-
-### Garnish
-
-Cherry on a cocktail pick
-
-### Bartender Notes
-
-- Add Sprite last to preserve carbonation.
-
----
-
-## West 5 Mai Tai
-
-### Glass
-
-Mai Tai Glass
-
-### Ingredients
-
-- 2 oz Bacardi Gold
-- Mai Tai Mix
-- 1 oz Myer's Dark Rum (Float)
-
-### Build
-
-1. Fill glass with ice.
-2. Add Bacardi Gold.
-3. Fill with Mai Tai Mix.
-4. Float Myer's Dark Rum.
-
-### Garnish
-
-- Lime
-- Cherry on umbrella pick
-
-### Bartender Notes
-
-- Leave room for the float.
-- Pour Myer's slowly for a clean layer.
-
----
-
 ## Mimosa
 
-### Glass
+**Glass:** 12 oz Glass
 
-12 oz Glass
-
-### Ingredients
+**Ingredients**
 
 - 1 Bottle JFJ Champagne
 - Orange Juice, Grapefruit Juice, or Cranberry Juice
 
-### Build
+**Build**
 
 1. Pour Champagne.
 2. Top with guest's juice choice.
 
-### Garnish
+**Garnish:** None
 
-None
-
-### Bartender Notes
+**Bartender Notes**
 
 - Serve without ice.
 - Pour slowly to control foaming.
 
-\newpage
-
-# ORANGE TAB
-
-## Espresso Martini
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Vodka
-- 1 oz Espresso
-- 0.5 oz Kahlua
-- 0.25 oz Simple Syrup
-
-### Build
-
-1. Add all ingredients to shaker with ice.
-2. Shake aggressively.
-3. Strain into glass.
-
-### Garnish
-
-None
-
-### Bartender Notes
-
-- A hard shake creates the crema.
-- Serve immediately after straining.
-
----
-
-## Hot Toddy
-
-### Glass
-
-Coffee Mug
-
-### Ingredients
-
-- 2 oz Whiskey
-- 0.5 oz Fireball
-- 1 Tbsp Honey
-- Hot Water
-
-### Build
-
-1. Add honey.
-2. Fill mug one-third full with hot water.
-3. Stir until honey dissolves.
-4. Add whiskey.
-5. Add Fireball.
-6. Stir again.
-
-### Garnish
-
-- Lemon Wedge
-- Cinnamon Bear on cocktail pick
-
-### Bartender Notes
-
-- Dissolve the honey before adding spirits.
-- Handle hot mugs carefully.
-
----
-
-## Aperol Spritz
-
-### Glass
-
-12 oz Glass
-
-### Ingredients
-
-- 1.5 oz Aperol
-- 3 oz Champagne
-- Soda Water
-
-### Build
-
-1. Fill glass with ice.
-2. Add Champagne.
-3. Add Aperol.
-4. Top with soda water.
-
-### Garnish
-
-None
-
-### Bartender Notes
-
-- Never shake.
-- Add soda gently.
-
----
-
-## Boulevardier
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 1.5 oz Bourbon
-- 0.75 oz Sweet Vermouth
-- 0.75 oz Campari
-
-### Build
-
-1. Add ingredients.
-2. Fill with ice.
-3. Stir until chilled.
-
-### Garnish
-
-None
-
-### Bartender Notes
-
-- Spirit-forward cocktail.
-- Stir, don't shake.
-
----
-
 ## Negroni
 
-### Glass
+**Glass:** 8 oz Glass
 
-8 oz Glass
-
-### Ingredients
+**Ingredients**
 
 - 1 oz Gin
 - 1 oz Sweet Vermouth
 - 1 oz Campari
 
-### Build
+**Build**
 
 1. Add ingredients.
 2. Fill with ice.
 3. Stir until chilled.
 
-### Garnish
+**Garnish:** None
 
-None
-
-### Bartender Notes
+**Bartender Notes**
 
 - Equal parts cocktail.
 - Stir to preserve clarity.
 
-\newpage
-
-# RED TAB
-
-## Martini
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2.5 oz Vodka or Gin
-- 0.5 oz Dolin Dry Vermouth
-
-### Build
-
-1. Shake with ice.
-2. Strain into an 8 oz glass.
-
-### Garnish
-
-Olives on a cocktail pick
-
-### House Variation
-
-Dirty Martini
-
-- Add 0.5 oz Olive Brine
-
-### Bartender Notes
-
-- Confirm vodka or gin.
-- Ask if the guest wants it dirty.
-- Follow the house recipe unless the guest requests otherwise.
-
----
-
-## Manhattan
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Rye
-- 1 oz Sweet Vermouth
-- 2 dashes Orange Bitters
-- 2 dashes Angostura Bitters
-
-### Build
-
-1. Add ingredients.
-2. Fill with ice.
-3. Stir until chilled.
-4. Strain into glass.
-
-### Garnish
-
-Cherry on cocktail pick
-
-### Bartender Notes
-
-- Stir only.
-- Measure the vermouth carefully.
-
----
-
-## Whiskey Sour
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Rye
-- 0.5 oz Lemon Juice
-- 0.5 oz Lime Juice
-- 0.5 oz Simple Syrup
-- 1 oz Egg White
-
-### Build
-
-1. Add ingredients.
-2. Dry shake.
-3. Add ice.
-4. Shake again.
-5. Strain over fresh ice.
-
-### Garnish
-
-Lemon Wedge
-
-### Bartender Notes
-
-- Egg white available from kitchen.
-- Omit if unavailable.
-- Dry shake before adding ice.
-
----
-
-## Lemon Drop
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Vodka
-- 0.75 oz Lemon Juice
-- 0.5 oz Simple Syrup
-- 0.25 oz Orange Curaçao or Triple Sec
-
-### Build
-
-1. Shake with ice.
-2. Strain into glass.
-
-### Garnish
-
-Lemon Wedge
-
-### Bartender Notes
-
-- Balance lemon and syrup carefully.
-- Shake until well chilled.
-
----
-
 ## Cosmopolitan
 
-### Glass
+**Glass:** 8 oz Glass
 
-8 oz Glass
-
-### Ingredients
+**Ingredients**
 
 - 1.5 oz Vodka
 - 1 oz Cranberry Juice
 - 0.5 oz Lime Juice
 - 0.5 oz Simple Syrup
 
-### Build
+**Build**
 
 1. Shake with ice.
 2. Strain into glass.
 
-### Garnish
+**Garnish:** Lime Wedge
 
-Lime Wedge
-
-### Bartender Notes
+**Bartender Notes**
 
 - Shake thoroughly.
 - Strain cleanly.
 
-\newpage
-
-# YELLOW TAB
-
-## Daiquiri
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Rum
-- 1 oz Lime Juice
-- 0.75 oz Simple Syrup
-
-### Build
-
-1. Shake with ice.
-2. Strain into glass.
-
-### Garnish
-
-Lime Wedge
-
-### Bartender Notes
-
-- Classic daiquiris are not frozen.
-- No soda.
-
----
-
-## Gimlet
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2.5 oz Gin
-- 0.5 oz Lime Juice
-- 0.25 oz Simple Syrup
-
-### Build
-
-1. Shake with ice.
-2. Strain into glass.
-
-### Garnish
-
-Lime Wedge
-
-### Bartender Notes
-
-- Gin-forward cocktail.
-- Shake thoroughly.
-
----
-
-## Margarita
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Tequila
-- 1 oz Lime Juice
-- 0.75 oz Orange Curaçao or Triple Sec
-- 0.5 oz Simple Syrup
-
-### Build
-
-1. Shake with ice.
-2. Dump into serving glass.
-
-### Garnish
-
-Lime Wedge
-
-### Bartender Notes
-
-- Dump means pour the entire shaker contents into the serving glass.
-- Confirm salted or Tajin rim if requested.
-
----
-
-## High Voltage *(Inactive)*
-
-### Glass
-
-Pint Glass
-
-### Ingredients
-
-- 2 oz Olympia Vodka
-- All-In Energy Drink (Any Flavor)
-
-### Build
-
-1. Fill pint glass with ice.
-2. Add vodka.
-3. Top with All-In Energy Drink.
-
-### Status
-
-Crossed out on the original training sheet.
-
-Confirm availability before serving.
-
-\newpage
-
-# WHITE TAB
-
-## Americano Spritz
-
-### Glass
-
-12 oz Glass
-
-### Ingredients
-
-- 1 oz Lyre's Italian Orange or Giffard Aperitif
-- 1 oz Lyre's Aperitif Rosso
-- Tonic
-
-### Build
-
-1. Fill with ice.
-2. Add Italian Orange.
-3. Add Aperitif Rosso.
-4. Top with tonic.
-5. Stir gently.
-
-### Garnish
-
-None
-
-### Bartender Notes
-
-- Add tonic last.
-
----
-
-## Non-Alcoholic Manhattan
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Lyre's American Malt
-- 1 oz Lyre's Aperitif Rosso
-- 4 dashes Angostura Bitters
-
-### Build
-
-1. Add ingredients.
-2. Fill with ice.
-3. Stir.
-
-### Garnish
-
-Cherry on cocktail pick
-
----
-
-## Non-Alcoholic Boulevardier
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 1 oz Lyre's American Malt
-- 1 oz Italian Orange or Giffard Aperitif
-- 1 oz Lyre's Aperitif Rosso
-
-### Build
-
-1. Add ingredients.
-2. Fill with ice.
-3. Stir.
-
-### Garnish
-
-Cherry on cocktail pick
-
----
-
-## Non-Alcoholic Old Fashioned
-
-### Glass
-
-8 oz Glass
-
-### Ingredients
-
-- 2 oz Lyre's American Malt
-- 0.5 oz Simple Syrup
-  - OR
-- 1 Sugar Cube muddled with water
-- 4 dashes Angostura Bitters
-- 4 dashes Orange Bitters
-
-### Build
-
-1. Add ingredients.
-2. Fill with ice.
-3. Stir.
-
-### Garnish
-
-Cherry on cocktail pick
-
-### Bartender Notes
-
-- Built exactly like the house Old Fashioned using Lyre's American Malt.
+```{=latex}
+\end{multicols}
+```
 
 \newpage
 
 # BARTENDING TECHNIQUES
 
 This section covers the fundamental methods used throughout the cocktail recipes in this manual.
-
----
 
 ## Build
 
@@ -1133,8 +1075,6 @@ Pour ingredients directly into the serving glass.
 - Add carbonated ingredients last.
 - Stir gently if necessary.
 - Do not overmix.
-
----
 
 ## Shake
 
@@ -1159,7 +1099,9 @@ Shake cocktails that contain:
 - A hard shake chills and dilutes the drink correctly.
 - Shake until the outside of the shaker becomes frosty.
 
----
+\newpage
+
+# BARTENDING TECHNIQUES
 
 ## Dry Shake
 
@@ -1176,8 +1118,6 @@ Used primarily for cocktails containing egg whites.
 ### Purpose
 
 Creates a stable foam before chilling the drink.
-
----
 
 ## Stir
 
@@ -1202,7 +1142,9 @@ Used for spirit-forward cocktails.
 - Stirring chills while maintaining clarity.
 - Never shake cocktails intended to be stirred.
 
----
+\newpage
+
+# BARTENDING TECHNIQUES
 
 ## Float
 
@@ -1218,8 +1160,6 @@ Slowly layer one ingredient on top of another.
 - Pour slowly over the back of a bar spoon.
 - Leave room in the glass before floating.
 
----
-
 ## Muddle
 
 Press ingredients gently against the bottom of the glass.
@@ -1234,8 +1174,6 @@ Press ingredients gently against the bottom of the glass.
 
 - Press gently.
 - Do not pulverize herbs.
-
----
 
 ## Fresh Ice
 
@@ -1264,7 +1202,10 @@ Never reuse the shaker ice.
 | 1.5 oz | 3 |
 | 2 oz | 4 |
 
----
+```{=latex}
+\begin{multicols}{2}
+\setlength{\parskip}{0pt}
+```
 
 ## Common Glassware
 
@@ -1273,8 +1214,6 @@ Never reuse the shaker ice.
 - 12 oz Glass
 - Pint Glass
 - Mai Tai Glass
-
----
 
 ## Common Garnishes
 
@@ -1287,79 +1226,44 @@ Never reuse the shaker ice.
 - Cinnamon Bear
 - Umbrella Pick
 
----
-
 ## Common Rims
 
 - Tajin
 - Salt
 - Sugar
 
----
-
 ## Common Terms
 
-### Build
+**Build:** Pour directly into the serving glass.
 
-Pour directly into the serving glass.
+**Shake:** Mix ingredients with ice.
 
----
+**Dry Shake:** Shake without ice before shaking again with ice.
 
-### Shake
+**Stir:** Mix gently with ice.
 
-Mix ingredients with ice.
+**Float:** Layer an ingredient on top.
 
----
+**Fresh Ice:** Discard shaker ice. Serve using fresh ice.
 
-### Dry Shake
+**Top:** Fill the remaining space with the specified mixer.
 
-Shake without ice before shaking again with ice.
+**Dump:** Pour the entire shaker contents, including the ice, into the serving glass.
 
----
+**Dash:** A small amount delivered from a bitters bottle.
 
-### Stir
+**Bar Spoon:** Approximately one teaspoon.
 
-Mix gently with ice.
-
----
-
-### Float
-
-Layer an ingredient on top.
-
----
-
-### Fresh Ice
-
-Discard shaker ice.
-
-Serve using fresh ice.
-
----
-
-### Top
-
-Fill the remaining space with the specified mixer.
-
----
-
-### Dump
-
-Pour the entire shaker contents, including the ice, into the serving glass.
-
----
-
-### Dash
-
-A small amount delivered from a bitters bottle.
-
----
-
-### Bar Spoon
-
-Approximately one teaspoon.
+```{=latex}
+\end{multicols}
+```
 
 \newpage
+
+```{=latex}
+\begin{multicols}{2}
+\setlength{\parskip}{0pt}
+```
 
 # BAR REFERENCE
 
@@ -1367,71 +1271,53 @@ Approximately one teaspoon.
 
 (To be completed.)
 
----
-
 ## Draft Beer
 
 (To be completed.)
-
----
 
 ## Bottled Beer
 
 (To be completed.)
 
----
-
 ## Wine List
 
 (To be completed.)
-
----
 
 ## House Spirits
 
 (To be completed.)
 
----
-
 ## Non-Alcoholic Spirits
 
 (To be completed.)
-
----
 
 ## Garnish Prep
 
 (To be completed.)
 
----
-
 ## Daily Prep
 
 (To be completed.)
-
----
 
 ## POS Shortcuts
 
 (To be completed.)
 
----
-
 ## Common Guest Questions
 
 (To be completed.)
-
----
 
 ## Seasonal Cocktails
 
 (To be completed.)
 
----
-
 ## Inventory Notes
 
 (To be completed.)
+
+```{=latex}
+\end{multicols}
+```
 
 \newpage
 
@@ -1507,8 +1393,6 @@ A smile and a friendly voice can go a long way.
   - Salsa
   - Guacamole
 
----
-
 ### Before Leaving
 
 - [ ] Fill syrup dispensers
@@ -1522,7 +1406,9 @@ A smile and a friendly voice can go a long way.
   - Steak knives
 - [ ] Clean alcove / entry
 
----
+\newpage
+
+# SIDE WORK
 
 ## Second Server
 
@@ -1539,8 +1425,6 @@ A smile and a friendly voice can go a long way.
   - Bathrooms
   - Hallway
 
----
-
 ### Before Leaving
 
 - [ ] Clean and fill:
@@ -1555,8 +1439,6 @@ A smile and a friendly voice can go a long way.
 - [ ] Verify all tables are clean
 - [ ] Clear dishes from pass bar
 - [ ] Dispose of spindle tickets
-
----
 
 ### Handwritten Note
 
@@ -1758,83 +1640,68 @@ Examples:
 
 \newpage
 
+```{=latex}
+\begin{multicols}{2}
+\setlength{\parskip}{0pt}
+```
+
 # BAR REFERENCE
 
 ## Liquor Shelf Layout
 
 (To be completed.)
 
----
-
 ## Beer List
 
 (To be completed.)
-
----
 
 ## Wine List
 
 (To be completed.)
 
----
-
 ## Draft Beer Rotation
 
 (To be completed.)
-
----
 
 ## House Spirits
 
 (To be completed.)
 
----
-
 ## Non-Alcoholic Spirits
 
 (To be completed.)
-
----
 
 ## Glassware Locations
 
 (To be completed.)
 
----
-
 ## Garnish Prep
 
 (To be completed.)
-
----
 
 ## Daily Prep
 
 (To be completed.)
 
----
-
 ## Inventory Notes
 
 (To be completed.)
-
----
 
 ## POS Shortcuts
 
 (To be completed.)
 
----
-
 ## Common Guest Questions
 
 (To be completed.)
 
----
-
 ## Seasonal Cocktails
 
 (To be completed.)
+
+```{=latex}
+\end{multicols}
+```
 
 \newpage
 
