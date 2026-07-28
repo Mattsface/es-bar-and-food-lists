@@ -1,18 +1,20 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{3pt}{6pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{12.25pt}
-\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{11.75pt}
+\setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
 
 # RED TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Martini
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Olives on a cocktail pick
 
 **Ingredients**
 
@@ -24,10 +26,9 @@
 1. Shake with ice.
 2. Strain into an 8 oz glass.
 
-**Garnish:** Olives on a cocktail pick
+**House Variation:**
 
-**House Variation:** Dirty Martini
-
+Dirty Martini
 - Add 0.5 oz Olive Brine
 
 **Bartender Notes**
@@ -36,9 +37,15 @@
 - Ask if the guest wants it dirty.
 - Follow the house recipe unless the guest requests otherwise.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Manhattan
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -54,16 +61,21 @@
 3. Stir until chilled.
 4. Strain into glass.
 
-**Garnish:** Cherry on cocktail pick
-
 **Bartender Notes**
 
 - Stir only.
 - Measure the vermouth carefully.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Whiskey Sour
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lemon Wedge
 
 **Ingredients**
 
@@ -81,17 +93,21 @@
 4. Shake again.
 5. Strain over fresh ice.
 
-**Garnish:** Lemon Wedge
-
 **Bartender Notes**
 
 - Egg white available from kitchen.
 - Omit if unavailable.
 - Dry shake before adding ice.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Lemon Drop
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lemon Wedge
 
 **Ingredients**
 
@@ -105,13 +121,11 @@
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lemon Wedge
-
 **Bartender Notes**
 
 - Balance lemon and syrup carefully.
 - Shake until well chilled.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```

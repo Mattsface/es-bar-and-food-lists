@@ -1,5 +1,7 @@
 ```{=latex}
+\titlespacing*{\section}{0pt}{14pt}{10pt}
 \begin{multicols}{2}
+\raggedcolumns
 \setlength{\parskip}{0pt}
 ```
 

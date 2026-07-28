@@ -1,15 +1,20 @@
+```{=latex}
+\titlespacing*{\section}{0pt}{20pt}{14pt}
+\setlength{\parskip}{4pt}
+```
+
 # BARTENDING TECHNIQUES
 
 ## Float
 
 Slowly layer one ingredient on top of another.
 
-### Examples
+**Examples**
 
 - Grand Marnier
 - Myer's Dark Rum
 
-### Tips
+**Tips**
 
 - Pour slowly over the back of a bar spoon.
 - Leave room in the glass before floating.
@@ -18,13 +23,13 @@ Slowly layer one ingredient on top of another.
 
 Press ingredients gently against the bottom of the glass.
 
-### Purpose
+**Purpose**
 
 - Dissolve sugar
 - Release oils
 - Release aromas
 
-### Tips
+**Tips**
 
 - Press gently.
 - Do not pulverize herbs.

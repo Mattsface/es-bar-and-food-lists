@@ -4,6 +4,19 @@
 \usepackage{multicol}
 \usepackage{etoolbox}
 
+\newcommand{\westfivecardbegin}{%
+  \leavevmode\begin{minipage}[t]{0.485\textwidth}%
+  \setlength{\parskip}{0.25em}%
+}
+\newcommand{\westfivecardend}{\end{minipage}}
+\newcommand{\westfivecardgap}{\hfill\null}
+\newcommand{\westfivecardrowsep}{\par\vspace{0.45em}\noindent}
+\newcommand{\westfivetabprep}{%
+  \titlespacing*{\section}{0pt}{0pt}{7pt}%
+  \titlespacing*{\subsection}{0pt}{0pt}{3pt}%
+  \setlist{itemsep=2pt,topsep=2pt,parsep=0pt,leftmargin=*}%
+}
+
 \setlist{nosep}
 \setlength{\parskip}{0.35em}
 

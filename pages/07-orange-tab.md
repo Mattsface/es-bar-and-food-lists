@@ -1,18 +1,19 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # ORANGE TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Espresso Martini
 
 **Glass:** 8 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -27,16 +28,23 @@
 2. Shake aggressively.
 3. Strain into glass.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - A hard shake creates the crema.
 - Serve immediately after straining.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Hot Toddy
 
 **Glass:** Coffee Mug
+
+**Garnish**
+
+- Lemon Wedge
+- Cinnamon Bear on cocktail pick
 
 **Ingredients**
 
@@ -54,19 +62,21 @@
 5. Add Fireball.
 6. Stir again.
 
-**Garnish**
-
-- Lemon Wedge
-- Cinnamon Bear on cocktail pick
-
 **Bartender Notes**
 
 - Dissolve the honey before adding spirits.
 - Handle hot mugs carefully.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Aperol Spritz
 
 **Glass:** 12 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -81,17 +91,20 @@
 3. Add Aperol.
 4. Top with soda water.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Never shake.
 - Add soda gently.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## Boulevardier
 
 **Glass:** 8 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -105,13 +118,11 @@
 2. Fill with ice.
 3. Stir until chilled.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Spirit-forward cocktail.
 - Stir, don't shake.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```

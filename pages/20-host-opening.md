@@ -1,8 +1,10 @@
+```{=latex}
+\setlength{\parskip}{5pt}
+```
+
 # HOST OPENING DUTIES
 
 Complete every item before crossing it off.
-
----
 
 - [ ] Set up patio
 - [ ] Clean patio
@@ -13,8 +15,6 @@ Complete every item before crossing it off.
 - [ ] Stock napkins
 - [ ] Stock to-go boxes
 - [ ] Stock towels
-
----
 
 Read through this list again before opening.
 

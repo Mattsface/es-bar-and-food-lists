@@ -2,7 +2,7 @@
 
 ## Second Server
 
-### Upon Arrival
+**Upon Arrival**
 
 - [ ] Bus dirty tables
 - [ ] Reset tables
@@ -15,7 +15,7 @@
   - Bathrooms
   - Hallway
 
-### Before Leaving
+**Before Leaving**
 
 - [ ] Clean and fill:
   - Salt shakers
@@ -30,7 +30,7 @@
 - [ ] Clear dishes from pass bar
 - [ ] Dispose of spindle tickets
 
-### Handwritten Note
+**Handwritten Note**
 
 - [ ] Remove spoons from:
   - Sour Cream

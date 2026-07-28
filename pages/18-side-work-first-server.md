@@ -2,7 +2,7 @@
 
 ## First Server
 
-### Upon Arrival
+**Upon Arrival**
 
 - [ ] Sweep sidewalk in front of café and record store
 - [ ] Ensure storm drain is clear
@@ -16,7 +16,7 @@
   - Salsa
   - Guacamole
 
-### Before Leaving
+**Before Leaving**
 
 - [ ] Fill syrup dispensers
 - [ ] Clean syrup tray

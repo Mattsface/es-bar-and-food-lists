@@ -10,8 +10,6 @@ date: "Revision 1.0"
 
 ## Bartender & Operations Guide
 
----
-
 **Owner**
 
 ______________________________________
@@ -23,8 +21,6 @@ ______________________________________
 **Revision**
 
 1.0
-
----
 
 ## Purpose
 
@@ -39,7 +35,9 @@ This manual provides a quick reference for:
 - Quick Reference Information
 - Personal Notes
 
----
+```{=latex}
+\vspace{0pt plus 1fill}
+```
 
 > **Mission**
 
@@ -51,6 +49,11 @@ This manual provides a quick reference for:
 
 \newpage
 
+```{=latex}
+\titlespacing*{\section}{0pt}{12pt}{8pt}
+\setlength{\parskip}{6pt}
+```
+
 # Revision History
 
 | Version | Date | Description |
@@ -59,8 +62,6 @@ This manual provides a quick reference for:
 | 1.1 | __________ | |
 | 1.2 | __________ | |
 | 2.0 | __________ | |
-
----
 
 Record every recipe or procedure change in this section.
 
@@ -163,8 +164,10 @@ Record every recipe or procedure change in this section.
 | 2 oz | 4 |
 
 ```{=latex}
+\titlespacing*{\section}{0pt}{8pt}{5pt}
 \begin{multicols}{2}
-\setlength{\parskip}{0pt}
+\raggedcolumns
+\setlength{\parskip}{2pt}
 ```
 
 ## Shake
@@ -242,20 +245,21 @@ Always discard the shaker ice and strain onto new serving ice.
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # GREEN TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Galway Girl
 
 **Glass:** Coffee Mug
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -267,17 +271,21 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Build in coffee mug.
 2. Top with drip coffee.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Hot coffee is added last.
 - Build directly in the serving mug.
 - Do not shake.
-  
+
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Gin Paul Jones
 
 **Glass:** Pint Glass
+
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -292,17 +300,22 @@ Always discard the shaker ice and strain onto new serving ice.
 2. Strain over fresh ice.
 3. Top with soda water.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Shake thoroughly.
 - Add soda after straining.
 - Leave room for carbonation.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Harder They Rum
 
 **Glass:** Pint Glass
+
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -318,18 +331,22 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Shake with ice.
 2. Strain over fresh ice.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Citrus cocktails are always shaken.
 - Use fresh serving ice.
+
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## My Paloma
 
 **Glass:** 12 oz Glass
 
 **Rim:** Tajin
+
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -345,34 +362,34 @@ Always discard the shaker ice and strain onto new serving ice.
 3. Add tequila and juices.
 4. Top with Squirt.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Add Squirt last.
 - Stir gently if needed.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{3pt}{6pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{12.25pt}
-\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{11.75pt}
+\setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
 
 # BLUE TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Ol' Dirty Fashioned
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on a cocktail pick
 
 **Ingredients**
 
@@ -392,19 +409,27 @@ Always discard the shaker ice and strain onto new serving ice.
 5. Add ice.
 6. Stir again for 5–10 turns to dilute.
 
-**Garnish:** Cherry on a cocktail pick
-
 **Bartender Notes**
 
 - Muddle only until the sugar dissolves.
 - Never shake an Old Fashioned.
 - The second stir chills and slightly dilutes the cocktail.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Proud Mary
 
 **Glass:** Pint Glass
 
 **Rim:** Tajin
+
+**Garnish**
+
+- Lemon
+- Olive
+- Pickle
 
 **Ingredients**
 
@@ -422,20 +447,21 @@ Always discard the shaker ice and strain onto new serving ice.
 5. Add Tabasco.
 6. Fill with Bloody Mary Mix.
 
-**Garnish**
-
-- Lemon
-- Olive
-- Pickle
-
 **Bartender Notes**
 
 - Add additional Tabasco upon request.
 - Make sure garnishes are secure.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Shirley Temple of the Dog
 
 **Glass:** 12 oz Glass
+
+**Garnish:** Cherry on a cocktail pick
 
 **Ingredients**
 
@@ -451,15 +477,22 @@ Always discard the shaker ice and strain onto new serving ice.
 4. Stir.
 5. Top with Sprite.
 
-**Garnish:** Cherry on a cocktail pick
-
 **Bartender Notes**
 
 - Add Sprite last to preserve carbonation.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## West 5 Mai Tai
 
 **Glass:** Mai Tai Glass
+
+**Garnish**
+
+- Lime
+- Cherry on umbrella pick
 
 **Ingredients**
 
@@ -474,37 +507,33 @@ Always discard the shaker ice and strain onto new serving ice.
 3. Fill with Mai Tai Mix.
 4. Float Myer's Dark Rum.
 
-**Garnish**
-
-- Lime
-- Cherry on umbrella pick
-
 **Bartender Notes**
 
 - Leave room for the float.
 - Pour Myer's slowly for a clean layer.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # ORANGE TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Espresso Martini
 
 **Glass:** 8 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -519,16 +548,23 @@ Always discard the shaker ice and strain onto new serving ice.
 2. Shake aggressively.
 3. Strain into glass.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - A hard shake creates the crema.
 - Serve immediately after straining.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Hot Toddy
 
 **Glass:** Coffee Mug
+
+**Garnish**
+
+- Lemon Wedge
+- Cinnamon Bear on cocktail pick
 
 **Ingredients**
 
@@ -546,19 +582,21 @@ Always discard the shaker ice and strain onto new serving ice.
 5. Add Fireball.
 6. Stir again.
 
-**Garnish**
-
-- Lemon Wedge
-- Cinnamon Bear on cocktail pick
-
 **Bartender Notes**
 
 - Dissolve the honey before adding spirits.
 - Handle hot mugs carefully.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Aperol Spritz
 
 **Glass:** 12 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -573,17 +611,20 @@ Always discard the shaker ice and strain onto new serving ice.
 3. Add Aperol.
 4. Top with soda water.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Never shake.
 - Add soda gently.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## Boulevardier
 
 **Glass:** 8 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -597,34 +638,34 @@ Always discard the shaker ice and strain onto new serving ice.
 2. Fill with ice.
 3. Stir until chilled.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Spirit-forward cocktail.
 - Stir, don't shake.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{3pt}{6pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{12.25pt}
-\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{11.75pt}
+\setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
 
 # RED TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Martini
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Olives on a cocktail pick
 
 **Ingredients**
 
@@ -636,10 +677,9 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Shake with ice.
 2. Strain into an 8 oz glass.
 
-**Garnish:** Olives on a cocktail pick
+**House Variation:**
 
-**House Variation:** Dirty Martini
-
+Dirty Martini
 - Add 0.5 oz Olive Brine
 
 **Bartender Notes**
@@ -648,9 +688,15 @@ Always discard the shaker ice and strain onto new serving ice.
 - Ask if the guest wants it dirty.
 - Follow the house recipe unless the guest requests otherwise.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Manhattan
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -666,16 +712,21 @@ Always discard the shaker ice and strain onto new serving ice.
 3. Stir until chilled.
 4. Strain into glass.
 
-**Garnish:** Cherry on cocktail pick
-
 **Bartender Notes**
 
 - Stir only.
 - Measure the vermouth carefully.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Whiskey Sour
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lemon Wedge
 
 **Ingredients**
 
@@ -693,17 +744,21 @@ Always discard the shaker ice and strain onto new serving ice.
 4. Shake again.
 5. Strain over fresh ice.
 
-**Garnish:** Lemon Wedge
-
 **Bartender Notes**
 
 - Egg white available from kitchen.
 - Omit if unavailable.
 - Dry shake before adding ice.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Lemon Drop
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lemon Wedge
 
 **Ingredients**
 
@@ -717,34 +772,33 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lemon Wedge
-
 **Bartender Notes**
 
 - Balance lemon and syrup carefully.
 - Shake until well chilled.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # YELLOW TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Daiquiri
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -757,16 +811,20 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Classic daiquiris are not frozen.
 - No soda.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Gimlet
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -779,16 +837,21 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Gin-forward cocktail.
 - Shake thoroughly.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Margarita
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -802,12 +865,14 @@ Always discard the shaker ice and strain onto new serving ice.
 1. Shake with ice.
 2. Dump into serving glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Dump means pour the entire shaker contents into the serving glass.
 - Confirm salted or Tajin rim if requested.
+
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## High Voltage *(Inactive)*
 
@@ -824,31 +889,33 @@ Always discard the shaker ice and strain onto new serving ice.
 2. Add vodka.
 3. Top with All-In Energy Drink.
 
-**Status:** Crossed out on the original training sheet.
+**Status:**
 
+Crossed out on the original training sheet.
 Confirm availability before serving.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # WHITE TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Americano Spritz
 
 **Glass:** 12 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -864,15 +931,19 @@ Confirm availability before serving.
 4. Top with tonic.
 5. Stir gently.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Add tonic last.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Non-Alcoholic Manhattan
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -886,11 +957,16 @@ Confirm availability before serving.
 2. Fill with ice.
 3. Stir.
 
-**Garnish:** Cherry on cocktail pick
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
 
 ## Non-Alcoholic Boulevardier
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -904,11 +980,15 @@ Confirm availability before serving.
 2. Fill with ice.
 3. Stir.
 
-**Garnish:** Cherry on cocktail pick
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## Non-Alcoholic Old Fashioned
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -925,37 +1005,34 @@ Confirm availability before serving.
 2. Fill with ice.
 3. Stir.
 
-**Garnish:** Cherry on cocktail pick
-
 **Bartender Notes**
 
 - Built exactly like the house Old Fashioned using Lyre's American Malt.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
 
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # PURPLE TAB
+
+```{=latex}
+\noindent\westfivecardbegin
+```
 
 ## Large Marge Margarita
 
 **Glass:** Pint Glass
 
-**Rim:**
+**Rim:** Tajin
 
-Tajin
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -973,16 +1050,20 @@ Tajin
 5. Fill with Margarita Mix.
 6. Float Grand Marnier.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Leave room for the float.
 - Pour Grand Marnier slowly over a bar spoon.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Mimosa
 
 **Glass:** 12 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -994,16 +1075,21 @@ Tajin
 1. Pour Champagne.
 2. Top with guest's juice choice.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Serve without ice.
 - Pour slowly to control foaming.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Negroni
 
 **Glass:** 8 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -1017,16 +1103,20 @@ Tajin
 2. Fill with ice.
 3. Stir until chilled.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Equal parts cocktail.
 - Stir to preserve clarity.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Cosmopolitan
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -1040,18 +1130,22 @@ Tajin
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Shake thoroughly.
 - Strain cleanly.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
 
 \newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+\setlength{\parskip}{2pt}
+```
 
 # BARTENDING TECHNIQUES
 
@@ -1061,7 +1155,7 @@ This section covers the fundamental methods used throughout the cocktail recipes
 
 Pour ingredients directly into the serving glass.
 
-### Common Examples
+**Common Examples**
 
 - Galway Girl
 - My Paloma
@@ -1070,7 +1164,7 @@ Pour ingredients directly into the serving glass.
 - Mimosa
 - Aperol Spritz
 
-### Tips
+**Tips**
 
 - Add carbonated ingredients last.
 - Stir gently if necessary.
@@ -1086,7 +1180,7 @@ Shake cocktails that contain:
 - Egg White
 - Espresso
 
-### Procedure
+**Procedure**
 
 1. Fill shaker with ice.
 2. Add ingredients.
@@ -1094,12 +1188,18 @@ Shake cocktails that contain:
 4. Shake vigorously for 10–15 seconds.
 5. Strain or dump according to recipe.
 
-### Tips
+**Tips**
 
 - A hard shake chills and dilutes the drink correctly.
 - Shake until the outside of the shaker becomes frosty.
 
 \newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{12pt}{8pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+\setlength{\parskip}{2pt}
+```
 
 # BARTENDING TECHNIQUES
 
@@ -1107,7 +1207,7 @@ Shake cocktails that contain:
 
 Used primarily for cocktails containing egg whites.
 
-### Procedure
+**Procedure**
 
 1. Add ingredients without ice.
 2. Shake vigorously.
@@ -1115,7 +1215,7 @@ Used primarily for cocktails containing egg whites.
 4. Shake again.
 5. Strain.
 
-### Purpose
+**Purpose**
 
 Creates a stable foam before chilling the drink.
 
@@ -1123,26 +1223,31 @@ Creates a stable foam before chilling the drink.
 
 Used for spirit-forward cocktails.
 
-### Common Examples
+**Common Examples**
 
 - Manhattan
 - Negroni
 - Boulevardier
 - Old Fashioned
 
-### Procedure
+**Procedure**
 
 1. Add ingredients.
 2. Fill with ice.
 3. Stir 20–30 seconds.
 4. Strain if required.
 
-### Tips
+**Tips**
 
 - Stirring chills while maintaining clarity.
 - Never shake cocktails intended to be stirred.
 
 \newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{20pt}{14pt}
+\setlength{\parskip}{4pt}
+```
 
 # BARTENDING TECHNIQUES
 
@@ -1150,12 +1255,12 @@ Used for spirit-forward cocktails.
 
 Slowly layer one ingredient on top of another.
 
-### Examples
+**Examples**
 
 - Grand Marnier
 - Myer's Dark Rum
 
-### Tips
+**Tips**
 
 - Pour slowly over the back of a bar spoon.
 - Leave room in the glass before floating.
@@ -1164,13 +1269,13 @@ Slowly layer one ingredient on top of another.
 
 Press ingredients gently against the bottom of the glass.
 
-### Purpose
+**Purpose**
 
 - Dissolve sugar
 - Release oils
 - Release aromas
 
-### Tips
+**Tips**
 
 - Press gently.
 - Do not pulverize herbs.
@@ -1203,8 +1308,10 @@ Never reuse the shaker ice.
 | 2 oz | 4 |
 
 ```{=latex}
+\titlespacing*{\section}{0pt}{8pt}{5pt}
 \begin{multicols}{2}
-\setlength{\parskip}{0pt}
+\raggedcolumns
+\setlength{\parskip}{2pt}
 ```
 
 ## Common Glassware
@@ -1261,7 +1368,9 @@ Never reuse the shaker ice.
 \newpage
 
 ```{=latex}
+\titlespacing*{\section}{0pt}{14pt}{10pt}
 \begin{multicols}{2}
+\raggedcolumns
 \setlength{\parskip}{0pt}
 ```
 
@@ -1329,8 +1438,6 @@ Be sure to make everyone feel welcome when they arrive and thank them warmly whe
 
 A smile and a friendly voice can go a long way.
 
----
-
 ## Duties & Responsibilities
 
 - [ ] Clear tables of dirty dishes
@@ -1358,8 +1465,6 @@ A smile and a friendly voice can go a long way.
 - [ ] Scrape and stack plates before placing them in the dish pit
 - [ ] Watch for guests needing assistance
 
----
-
 ## End of Day
 
 - [ ] Clean and fill ketchup bottles
@@ -1379,7 +1484,7 @@ A smile and a friendly voice can go a long way.
 
 ## First Server
 
-### Upon Arrival
+**Upon Arrival**
 
 - [ ] Sweep sidewalk in front of café and record store
 - [ ] Ensure storm drain is clear
@@ -1393,7 +1498,7 @@ A smile and a friendly voice can go a long way.
   - Salsa
   - Guacamole
 
-### Before Leaving
+**Before Leaving**
 
 - [ ] Fill syrup dispensers
 - [ ] Clean syrup tray
@@ -1412,7 +1517,7 @@ A smile and a friendly voice can go a long way.
 
 ## Second Server
 
-### Upon Arrival
+**Upon Arrival**
 
 - [ ] Bus dirty tables
 - [ ] Reset tables
@@ -1425,7 +1530,7 @@ A smile and a friendly voice can go a long way.
   - Bathrooms
   - Hallway
 
-### Before Leaving
+**Before Leaving**
 
 - [ ] Clean and fill:
   - Salt shakers
@@ -1440,7 +1545,7 @@ A smile and a friendly voice can go a long way.
 - [ ] Clear dishes from pass bar
 - [ ] Dispose of spindle tickets
 
-### Handwritten Note
+**Handwritten Note**
 
 - [ ] Remove spoons from:
   - Sour Cream
@@ -1449,11 +1554,13 @@ A smile and a friendly voice can go a long way.
 
 \newpage
 
+```{=latex}
+\setlength{\parskip}{5pt}
+```
+
 # HOST OPENING DUTIES
 
 Complete every item before crossing it off.
-
----
 
 - [ ] Set up patio
 - [ ] Clean patio
@@ -1465,19 +1572,19 @@ Complete every item before crossing it off.
 - [ ] Stock to-go boxes
 - [ ] Stock towels
 
----
-
 Read through this list again before opening.
 
 If anything could not be completed, communicate it to your servers.
 
 \newpage
 
+```{=latex}
+\setlength{\parskip}{4pt}
+```
+
 # HOST CLOSING DUTIES
 
 Complete every item before crossing it off.
-
----
 
 - [ ] Replace table menus with Happy Hour menus
 - [ ] Bring patio buckets inside
@@ -1499,8 +1606,6 @@ Complete every item before crossing it off.
 - [ ] Fill sanitizer
 - [ ] Stock towels
 
----
-
 Read through this list again before leaving.
 
 If anything could not be completed, communicate it to your servers.
@@ -1512,8 +1617,6 @@ If anything could not be completed, communicate it to your servers.
 Complete every item before crossing it off.
 
 Circle anything that could not be completed.
-
----
 
 - [ ] Wipe tables
 - [ ] Straighten tables
@@ -1548,8 +1651,6 @@ Circle anything that could not be completed.
 - [ ] Record any shortages or overages
 - [ ] Turn on bar sign at bottom of stairs
 
----
-
 Read through this list again before opening.
 
 \newpage
@@ -1559,8 +1660,6 @@ Read through this list again before opening.
 Complete every item before crossing it off.
 
 Circle anything that could not be completed.
-
----
 
 - [ ] Wipe rails
 - [ ] Straighten rails
@@ -1603,11 +1702,14 @@ Circle anything that could not be completed.
 - [ ] Complete bar report sheet
 - [ ] Count till to $200
 
----
-
 Read through this list again before leaving.
 
 \newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\setlength{\parskip}{4pt}
+```
 
 # REVISION HISTORY
 
@@ -1624,8 +1726,6 @@ Record all recipe changes, procedure updates, and additions to this manual.
 | | | | |
 | | | | |
 
----
-
 ## Notes
 
 Use this page to document any changes made by management.
@@ -1641,7 +1741,9 @@ Examples:
 \newpage
 
 ```{=latex}
+\titlespacing*{\section}{0pt}{14pt}{10pt}
 \begin{multicols}{2}
+\raggedcolumns
 \setlength{\parskip}{0pt}
 ```
 
@@ -1715,8 +1817,6 @@ Topic
 
 ______________________________
 
----
-
 Notes
 
 ______________________________________________________
@@ -1738,8 +1838,6 @@ ______________________________________________________
 ______________________________________________________
 
 ______________________________________________________
-
----
 
 Action Items
 
@@ -1761,8 +1859,6 @@ Topic
 
 ______________________________
 
----
-
 Notes
 
 ______________________________________________________
@@ -1784,8 +1880,6 @@ ______________________________________________________
 ______________________________________________________
 
 ______________________________________________________
-
----
 
 Action Items
 
@@ -1807,8 +1901,6 @@ Topic
 
 ______________________________
 
----
-
 Notes
 
 ______________________________________________________
@@ -1830,8 +1922,6 @@ ______________________________________________________
 ______________________________________________________
 
 ______________________________________________________
-
----
 
 Action Items
 
@@ -1849,21 +1939,15 @@ Action Items
 
 ______________________________________
 
----
-
-### Glass
+**Glass:**
 
 ______________________________________
 
----
-
-### Rim
+**Rim:**
 
 ______________________________________
 
----
-
-### Ingredients
+**Ingredients**
 
 - ____________________________________
 
@@ -1877,9 +1961,7 @@ ______________________________________
 
 - ____________________________________
 
----
-
-### Build
+**Build**
 
 1.
 
@@ -1891,15 +1973,11 @@ ______________________________________
 
 5.
 
----
-
-### Garnish
+**Garnish:**
 
 ______________________________________
 
----
-
-### Bartender Notes
+**Bartender Notes**
 
 ______________________________________________________
 
@@ -1913,6 +1991,11 @@ ______________________________________________________
 
 \newpage
 
+```{=latex}
+\titlespacing*{\section}{0pt}{14pt}{10pt}
+\setlength{\parskip}{6pt}
+```
+
 # CONTACTS
 
 ## Restaurant
@@ -1924,8 +2007,6 @@ ______________________________
 Address
 
 ______________________________
-
----
 
 ## Management
 
@@ -1945,8 +2026,6 @@ Kitchen Manager
 
 ______________________________
 
----
-
 ## Emergency Contacts
 
 ______________________________
@@ -1954,8 +2033,6 @@ ______________________________
 ______________________________
 
 ______________________________
-
----
 
 ## Vendors
 
@@ -1966,6 +2043,11 @@ ______________________________
 ______________________________
 
 \newpage
+
+```{=latex}
+\titlespacing*{\section}{0pt}{16pt}{12pt}
+\setlength{\parskip}{8pt}
+```
 
 # INDEX
 
@@ -1981,8 +2063,6 @@ ______________________________________________________
 
 ______________________________________________________
 
----
-
 ## Procedures
 
 ______________________________________________________
@@ -1992,8 +2072,6 @@ ______________________________________________________
 ______________________________________________________
 
 ______________________________________________________
-
----
 
 ## Notes
 

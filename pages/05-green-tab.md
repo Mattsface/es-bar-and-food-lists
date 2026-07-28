@@ -1,18 +1,19 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # GREEN TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Galway Girl
 
 **Glass:** Coffee Mug
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -24,17 +25,21 @@
 1. Build in coffee mug.
 2. Top with drip coffee.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Hot coffee is added last.
 - Build directly in the serving mug.
 - Do not shake.
-  
+
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Gin Paul Jones
 
 **Glass:** Pint Glass
+
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -49,17 +54,22 @@
 2. Strain over fresh ice.
 3. Top with soda water.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Shake thoroughly.
 - Add soda after straining.
 - Leave room for carbonation.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Harder They Rum
 
 **Glass:** Pint Glass
+
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -75,18 +85,22 @@
 1. Shake with ice.
 2. Strain over fresh ice.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Citrus cocktails are always shaken.
 - Use fresh serving ice.
+
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## My Paloma
 
 **Glass:** 12 oz Glass
 
 **Rim:** Tajin
+
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -102,13 +116,11 @@
 3. Add tequila and juices.
 4. Top with Squirt.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Add Squirt last.
 - Stir gently if needed.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```

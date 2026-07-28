@@ -4,8 +4,6 @@ Complete every item before crossing it off.
 
 Circle anything that could not be completed.
 
----
-
 - [ ] Wipe tables
 - [ ] Straighten tables
 - [ ] Set tables
@@ -38,7 +36,5 @@ Circle anything that could not be completed.
 - [ ] Count drawer to $200
 - [ ] Record any shortages or overages
 - [ ] Turn on bar sign at bottom of stairs
-
----
 
 Read through this list again before opening.

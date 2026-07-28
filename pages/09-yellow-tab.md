@@ -1,18 +1,19 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # YELLOW TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Daiquiri
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -25,16 +26,20 @@
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Classic daiquiris are not frozen.
 - No soda.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Gimlet
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -47,16 +52,21 @@
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Gin-forward cocktail.
 - Shake thoroughly.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Margarita
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -70,12 +80,14 @@
 1. Shake with ice.
 2. Dump into serving glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Dump means pour the entire shaker contents into the serving glass.
 - Confirm salted or Tajin rim if requested.
+
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## High Voltage *(Inactive)*
 
@@ -92,10 +104,11 @@
 2. Add vodka.
 3. Top with All-In Energy Drink.
 
-**Status:** Crossed out on the original training sheet.
+**Status:**
 
+Crossed out on the original training sheet.
 Confirm availability before serving.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```

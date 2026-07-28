@@ -1,8 +1,10 @@
+```{=latex}
+\setlength{\parskip}{4pt}
+```
+
 # HOST CLOSING DUTIES
 
 Complete every item before crossing it off.
-
----
 
 - [ ] Replace table menus with Happy Hour menus
 - [ ] Bring patio buckets inside
@@ -23,8 +25,6 @@ Complete every item before crossing it off.
 - [ ] Pick up trash
 - [ ] Fill sanitizer
 - [ ] Stock towels
-
----
 
 Read through this list again before leaving.
 

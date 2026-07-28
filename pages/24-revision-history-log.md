@@ -1,3 +1,8 @@
+```{=latex}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\setlength{\parskip}{4pt}
+```
+
 # REVISION HISTORY
 
 Record all recipe changes, procedure updates, and additions to this manual.
@@ -12,8 +17,6 @@ Record all recipe changes, procedure updates, and additions to this manual.
 | | | | |
 | | | | |
 | | | | |
-
----
 
 ## Notes
 

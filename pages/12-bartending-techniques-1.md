@@ -1,3 +1,9 @@
+```{=latex}
+\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+\setlength{\parskip}{2pt}
+```
+
 # BARTENDING TECHNIQUES
 
 This section covers the fundamental methods used throughout the cocktail recipes in this manual.
@@ -6,7 +12,7 @@ This section covers the fundamental methods used throughout the cocktail recipes
 
 Pour ingredients directly into the serving glass.
 
-### Common Examples
+**Common Examples**
 
 - Galway Girl
 - My Paloma
@@ -15,7 +21,7 @@ Pour ingredients directly into the serving glass.
 - Mimosa
 - Aperol Spritz
 
-### Tips
+**Tips**
 
 - Add carbonated ingredients last.
 - Stir gently if necessary.
@@ -31,7 +37,7 @@ Shake cocktails that contain:
 - Egg White
 - Espresso
 
-### Procedure
+**Procedure**
 
 1. Fill shaker with ice.
 2. Add ingredients.
@@ -39,7 +45,7 @@ Shake cocktails that contain:
 4. Shake vigorously for 10–15 seconds.
 5. Strain or dump according to recipe.
 
-### Tips
+**Tips**
 
 - A hard shake chills and dilutes the drink correctly.
 - Shake until the outside of the shaker becomes frosty.

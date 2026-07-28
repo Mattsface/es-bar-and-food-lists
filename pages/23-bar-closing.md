@@ -4,8 +4,6 @@ Complete every item before crossing it off.
 
 Circle anything that could not be completed.
 
----
-
 - [ ] Wipe rails
 - [ ] Straighten rails
 - [ ] Wipe tables
@@ -46,7 +44,5 @@ Circle anything that could not be completed.
 - [ ] Close drawer
 - [ ] Complete bar report sheet
 - [ ] Count till to $200
-
----
 
 Read through this list again before leaving.

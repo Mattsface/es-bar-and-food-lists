@@ -1,22 +1,21 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # PURPLE TAB
+
+```{=latex}
+\noindent\westfivecardbegin
+```
 
 ## Large Marge Margarita
 
 **Glass:** Pint Glass
 
-**Rim:**
+**Rim:** Tajin
 
-Tajin
+**Garnish:** Lime
 
 **Ingredients**
 
@@ -34,16 +33,20 @@ Tajin
 5. Fill with Margarita Mix.
 6. Float Grand Marnier.
 
-**Garnish:** Lime
-
 **Bartender Notes**
 
 - Leave room for the float.
 - Pour Grand Marnier slowly over a bar spoon.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Mimosa
 
 **Glass:** 12 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -55,16 +58,21 @@ Tajin
 1. Pour Champagne.
 2. Top with guest's juice choice.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Serve without ice.
 - Pour slowly to control foaming.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Negroni
 
 **Glass:** 8 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -78,16 +86,20 @@ Tajin
 2. Fill with ice.
 3. Stir until chilled.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Equal parts cocktail.
 - Stir to preserve clarity.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Cosmopolitan
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Lime Wedge
 
 **Ingredients**
 
@@ -101,13 +113,11 @@ Tajin
 1. Shake with ice.
 2. Strain into glass.
 
-**Garnish:** Lime Wedge
-
 **Bartender Notes**
 
 - Shake thoroughly.
 - Strain cleanly.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```

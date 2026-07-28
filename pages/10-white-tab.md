@@ -1,18 +1,19 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{6pt}{10pt}
-\titlespacing*{\subsection}{0pt}{13pt}{6pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{14pt}
-\setlist{itemsep=4pt,topsep=4pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{12.75pt}
 ```
 
 # WHITE TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Americano Spritz
 
 **Glass:** 12 oz Glass
+
+**Garnish:** None
 
 **Ingredients**
 
@@ -28,15 +29,19 @@
 4. Top with tonic.
 5. Stir gently.
 
-**Garnish:** None
-
 **Bartender Notes**
 
 - Add tonic last.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Non-Alcoholic Manhattan
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -50,11 +55,16 @@
 2. Fill with ice.
 3. Stir.
 
-**Garnish:** Cherry on cocktail pick
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
 
 ## Non-Alcoholic Boulevardier
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -68,11 +78,15 @@
 2. Fill with ice.
 3. Stir.
 
-**Garnish:** Cherry on cocktail pick
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
 
 ## Non-Alcoholic Old Fashioned
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on cocktail pick
 
 **Ingredients**
 
@@ -89,12 +103,10 @@
 2. Fill with ice.
 3. Stir.
 
-**Garnish:** Cherry on cocktail pick
-
 **Bartender Notes**
 
 - Built exactly like the house Old Fashioned using Lyre's American Malt.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```

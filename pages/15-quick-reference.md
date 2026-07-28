@@ -10,8 +10,10 @@
 | 2 oz | 4 |
 
 ```{=latex}
+\titlespacing*{\section}{0pt}{8pt}{5pt}
 \begin{multicols}{2}
-\setlength{\parskip}{0pt}
+\raggedcolumns
+\setlength{\parskip}{2pt}
 ```
 
 ## Common Glassware

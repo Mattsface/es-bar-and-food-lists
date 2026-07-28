@@ -10,8 +10,6 @@ date: "Revision 1.0"
 
 ## Bartender & Operations Guide
 
----
-
 **Owner**
 
 ______________________________________
@@ -23,8 +21,6 @@ ______________________________________
 **Revision**
 
 1.0
-
----
 
 ## Purpose
 
@@ -39,7 +35,9 @@ This manual provides a quick reference for:
 - Quick Reference Information
 - Personal Notes
 
----
+```{=latex}
+\vspace{0pt plus 1fill}
+```
 
 > **Mission**
 

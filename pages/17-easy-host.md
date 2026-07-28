@@ -6,8 +6,6 @@ Be sure to make everyone feel welcome when they arrive and thank them warmly whe
 
 A smile and a friendly voice can go a long way.
 
----
-
 ## Duties & Responsibilities
 
 - [ ] Clear tables of dirty dishes
@@ -34,8 +32,6 @@ A smile and a friendly voice can go a long way.
 - [ ] Bring silverware from the dish pit
 - [ ] Scrape and stack plates before placing them in the dish pit
 - [ ] Watch for guests needing assistance
-
----
 
 ## End of Day
 

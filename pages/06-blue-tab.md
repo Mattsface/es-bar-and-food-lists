@@ -1,18 +1,20 @@
 ```{=latex}
-\titlespacing*{\section}{0pt}{3pt}{6pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
-\setlength{\parskip}{0pt}
-\setlength{\baselineskip}{12.25pt}
-\setlist{itemsep=1pt,topsep=1pt,parsep=0pt}
-\begin{multicols}{2}
-\raggedcolumns
+\westfivetabprep
+\setlength{\baselineskip}{11.75pt}
+\setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
 
 # BLUE TAB
 
+```{=latex}
+\noindent\westfivecardbegin
+```
+
 ## Ol' Dirty Fashioned
 
 **Glass:** 8 oz Glass
+
+**Garnish:** Cherry on a cocktail pick
 
 **Ingredients**
 
@@ -32,19 +34,27 @@
 5. Add ice.
 6. Stir again for 5–10 turns to dilute.
 
-**Garnish:** Cherry on a cocktail pick
-
 **Bartender Notes**
 
 - Muddle only until the sugar dissolves.
 - Never shake an Old Fashioned.
 - The second stir chills and slightly dilutes the cocktail.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## Proud Mary
 
 **Glass:** Pint Glass
 
 **Rim:** Tajin
+
+**Garnish**
+
+- Lemon
+- Olive
+- Pickle
 
 **Ingredients**
 
@@ -62,20 +72,21 @@
 5. Add Tabasco.
 6. Fill with Bloody Mary Mix.
 
-**Garnish**
-
-- Lemon
-- Olive
-- Pickle
-
 **Bartender Notes**
 
 - Add additional Tabasco upon request.
 - Make sure garnishes are secure.
 
+```{=latex}
+\westfivecardend
+\westfivecardrowsep\westfivecardbegin
+```
+
 ## Shirley Temple of the Dog
 
 **Glass:** 12 oz Glass
+
+**Garnish:** Cherry on a cocktail pick
 
 **Ingredients**
 
@@ -91,15 +102,22 @@
 4. Stir.
 5. Top with Sprite.
 
-**Garnish:** Cherry on a cocktail pick
-
 **Bartender Notes**
 
 - Add Sprite last to preserve carbonation.
 
+```{=latex}
+\westfivecardend\westfivecardgap\westfivecardbegin
+```
+
 ## West 5 Mai Tai
 
 **Glass:** Mai Tai Glass
+
+**Garnish**
+
+- Lime
+- Cherry on umbrella pick
 
 **Ingredients**
 
@@ -114,16 +132,11 @@
 3. Fill with Mai Tai Mix.
 4. Float Myer's Dark Rum.
 
-**Garnish**
-
-- Lime
-- Cherry on umbrella pick
-
 **Bartender Notes**
 
 - Leave room for the float.
 - Pour Myer's slowly for a clean layer.
 
 ```{=latex}
-\end{multicols}
+\westfivecardend
 ```
