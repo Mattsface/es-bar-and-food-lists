@@ -1,0 +1,24 @@
+\usepackage[letterpaper,margin=0.75in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{etoolbox}
+
+\newcommand{\recipecardbegin}{%
+  \leavevmode\begin{minipage}[t]{0.485\textwidth}%
+  \setlength{\parskip}{0.25em}%
+}
+\newcommand{\recipecardend}{\end{minipage}}
+\newcommand{\recipecardgap}{\hfill\null}
+\newcommand{\recipecardrowsep}{\par\vspace{0.45em}\noindent}
+\newcommand{\recipecardtabprep}{%
+  \titlespacing*{\section}{0pt}{0pt}{7pt}%
+  \titlespacing*{\subsection}{0pt}{0pt}{3pt}%
+  \setlist{itemsep=2pt,topsep=2pt,parsep=0pt,leftmargin=*}%
+}
+
+\setlist{nosep}
+\setlength{\parskip}{0.35em}
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
