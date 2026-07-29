@@ -7,42 +7,42 @@
 
 # Cocktail Recipes
 
-## GREEN TAB
+## PINK TAB
 
 - Galway Girl
 - Gin Paul Jones
 - Harder They Rum
 - My Paloma
 
-## BLUE TAB
+## LIGHT GREEN TAB
 
 - Ol' Dirty Fashioned
 - Proud Mary
 - Shirley Temple of the Dog
 - Mai Tai
 
-## ORANGE TAB
+## BLUE TAB
 
 - Espresso Martini
 - Hot Toddy
 - Aperol Spritz
 - Boulevardier
 
-## RED TAB
+## ORANGE TAB
 
 - Martini
 - Manhattan
 - Whiskey Sour
 - Lemon Drop
 
-## YELLOW TAB
+## PURPLE TAB
 
 - Daiquiri
 - Gimlet
 - Margarita
 - High Voltage *(Inactive)*
 
-## WHITE TAB
+## DARK GREEN TAB
 
 - Americano Spritz
 - Shirley Temple
@@ -50,7 +50,7 @@
 - Non-Alcoholic Boulevardier
 - Non-Alcoholic Old Fashioned
 
-## PURPLE TAB
+## YELLOW TAB
 
 - Large Marge Margarita
 - Mimosa
