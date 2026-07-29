@@ -136,6 +136,7 @@ Record every recipe or procedure change in this section.
 ## WHITE TAB
 
 - Americano Spritz
+- Shirley Temple
 - Non-Alcoholic Manhattan
 - Non-Alcoholic Boulevardier
 - Non-Alcoholic Old Fashioned
@@ -1008,7 +1009,9 @@ Confirm availability before serving.
 
 ```{=latex}
 \recipecardtabprep
-\setlength{\baselineskip}{12.75pt}
+\enlargethispage{5\baselineskip}
+\setlength{\baselineskip}{10.75pt}
+\setlist{itemsep=0pt,topsep=0pt,parsep=0pt}
 ```
 
 # WHITE TAB
@@ -1040,6 +1043,48 @@ Confirm availability before serving.
 **Bartender Notes**
 
 - Add tonic last.
+
+```{=latex}
+\recipecardend\recipecardgap\recipecardbegin
+```
+
+## Shirley Temple
+
+**Glass:** 12 oz Glass
+
+**Garnish:** Cherry on a cocktail pick
+
+**Ingredients**
+
+- 0.75 oz Grenadine
+- Sprite
+
+**Build**
+
+1. Fill glass with ice.
+2. Add Grenadine.
+3. Stir.
+4. Top with Sprite.
+
+**Bartender Notes**
+
+- Add Sprite last to preserve carbonation.
+
+**Advanced Variation:**
+
+**Garnish:** Maraschino Cherry and Orange Slice
+
+**Ingredients**
+
+- 4 oz Lemon-Lime Soda
+- 2 oz Ginger Ale
+- 1 tsp Grenadine
+
+**Build**
+
+1. Pour the lemon-lime soda, ginger ale, and grenadine into a highball glass almost filled with ice cubes.
+2. Stir well.
+3. Garnish with the cherry and the orange slice.
 
 ```{=latex}
 \recipecardend\recipecardgap\recipecardbegin

@@ -4,7 +4,7 @@
 \setlist{itemsep=0pt,topsep=1pt,parsep=0pt}
 ```
 
-# RED TAB
+# ORANGE TAB
 
 ```{=latex}
 \noindent\recipecardbegin

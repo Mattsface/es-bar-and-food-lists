@@ -3,7 +3,7 @@
 \setlength{\baselineskip}{12.75pt}
 ```
 
-# PURPLE TAB
+# YELLOW TAB
 
 ```{=latex}
 \noindent\recipecardbegin
