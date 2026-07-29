@@ -45,6 +45,7 @@
 ## WHITE TAB
 
 - Americano Spritz
+- Shirley Temple
 - Non-Alcoholic Manhattan
 - Non-Alcoholic Boulevardier
 - Non-Alcoholic Old Fashioned
