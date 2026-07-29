@@ -47,6 +47,18 @@ This manual provides a quick reference for:
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \titlespacing*{\section}{0pt}{12pt}{8pt}
 \setlength{\parskip}{6pt}
@@ -64,6 +76,18 @@ This manual provides a quick reference for:
 Record every recipe or procedure change in this section.
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \begin{multicols}{2}
@@ -149,6 +173,18 @@ Record every recipe or procedure change in this section.
 ```
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # Quick Start
 
@@ -241,6 +277,18 @@ Always discard the shaker ice and strain onto new serving ice.
 ```
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \recipecardtabprep
@@ -370,6 +418,18 @@ Always discard the shaker ice and strain onto new serving ice.
 ```
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \recipecardtabprep
@@ -516,6 +576,18 @@ Always discard the shaker ice and strain onto new serving ice.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
@@ -646,6 +718,18 @@ Always discard the shaker ice and strain onto new serving ice.
 ```
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \recipecardtabprep
@@ -781,6 +865,18 @@ Dirty Martini
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
@@ -898,6 +994,18 @@ Confirm availability before serving.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \recipecardtabprep
 \setlength{\baselineskip}{12.75pt}
@@ -1012,6 +1120,18 @@ Confirm availability before serving.
 ```
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \recipecardtabprep
@@ -1139,6 +1259,18 @@ Confirm availability before serving.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \titlespacing*{\section}{0pt}{10pt}{6pt}
 \titlespacing*{\subsection}{0pt}{6pt}{3pt}
@@ -1193,6 +1325,18 @@ Shake cocktails that contain:
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \titlespacing*{\section}{0pt}{12pt}{8pt}
 \titlespacing*{\subsection}{0pt}{6pt}{3pt}
@@ -1241,6 +1385,18 @@ Used for spirit-forward cocktails.
 - Never shake cocktails intended to be stirred.
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \titlespacing*{\section}{0pt}{20pt}{14pt}
@@ -1293,6 +1449,18 @@ Always:
 Never reuse the shaker ice.
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # QUICK REFERENCE
 
@@ -1365,6 +1533,18 @@ Never reuse the shaker ice.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \titlespacing*{\section}{0pt}{14pt}{10pt}
 \begin{multicols}{2}
@@ -1428,6 +1608,18 @@ Never reuse the shaker ice.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 # EASY HOST
 
 As our host, you are the first person that the public will be in contact with.
@@ -1478,6 +1670,18 @@ A smile and a friendly voice can go a long way.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 # SIDE WORK
 
 ## First Server
@@ -1510,6 +1714,18 @@ A smile and a friendly voice can go a long way.
 - [ ] Clean alcove / entry
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # SIDE WORK
 
@@ -1552,6 +1768,18 @@ A smile and a friendly voice can go a long way.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \setlength{\parskip}{5pt}
 ```
@@ -1575,6 +1803,18 @@ Read through this list again before opening.
 If anything could not be completed, communicate it to your servers.
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \setlength{\parskip}{4pt}
@@ -1609,6 +1849,18 @@ Read through this list again before leaving.
 If anything could not be completed, communicate it to your servers.
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # BAR OPENING DUTIES
 
@@ -1652,6 +1904,18 @@ Circle anything that could not be completed.
 Read through this list again before opening.
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # BAR CLOSING DUTIES
 
@@ -1704,6 +1968,18 @@ Read through this list again before leaving.
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \titlespacing*{\section}{0pt}{10pt}{6pt}
 \setlength{\parskip}{4pt}
@@ -1737,6 +2013,18 @@ Examples:
 - Equipment changes
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \titlespacing*{\section}{0pt}{14pt}{10pt}
@@ -1805,47 +2093,17 @@ Examples:
 
 \newpage
 
-# PERSONAL NOTES
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
 
-Date
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
 
-______________________________
-
-Topic
-
-______________________________
-
-Notes
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-______________________________________________________
-
-Action Items
-
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-- [ ]
-
-\newpage
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # PERSONAL NOTES
 
@@ -1889,6 +2147,18 @@ Action Items
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 # PERSONAL NOTES
 
 Date
@@ -1930,6 +2200,72 @@ Action Items
 - [ ]
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
+# PERSONAL NOTES
+
+Date
+
+______________________________
+
+Topic
+
+______________________________
+
+Notes
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+______________________________________________________
+
+Action Items
+
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+- [ ]
+
+\newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 # BLANK RECIPE CARD
 
@@ -1989,6 +2325,18 @@ ______________________________________________________
 
 \newpage
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
+
 ```{=latex}
 \titlespacing*{\section}{0pt}{14pt}{10pt}
 \setlength{\parskip}{6pt}
@@ -2041,6 +2389,18 @@ ______________________________
 ______________________________
 
 \newpage
+
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
+```{=opendocument}
+<text:p text:style-name="PageBreak"/>
+```
+
+```{=html}
+<div style="page-break-after: always;"></div>
+```
 
 ```{=latex}
 \titlespacing*{\section}{0pt}{16pt}{12pt}
